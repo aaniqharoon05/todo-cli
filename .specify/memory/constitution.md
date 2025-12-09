@@ -1,55 +1,47 @@
-# [PROJECT_NAME] Constitution
+<!-- Sync Impact Report:
+Version change: None -> 1.0.0
+Modified principles: None (initial creation)
+Added sections: Core Principles, Requirements, Quality Gates, Governance
+Removed sections: None
+Templates requiring updates:
+- .specify/templates/plan-template.md: ⚠ pending (review for alignment with new principles)
+- .specify/templates/spec-template.md: ⚠ pending (review for scope/requirements alignment)
+- .specify/templates/tasks-template.md: ⚠ pending (review for task categorization alignment)
+- .specify/templates/commands/*.md: ⚠ pending (review for outdated references)
+- README.md: ⚠ pending (update references to principles)
+- docs/quickstart.md: ⚠ pending (if applicable)
+Follow-up TODOs: None
+-->
+# Todo In-Memory Python Console App Constitution
 <!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Basic Level Functionality
+Implement all 5 Basic Level features (Add, Delete, Update, View, Mark Complete) for a command-line todo application.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Spec-Driven Development
+Utilize Claude Code and Spec-Kit Plus for spec-driven development, ensuring all features are defined and tracked through specifications.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Clean Code and Project Structure
+Adhere to clean code principles and maintain a proper Python project structure, including a `/src` folder for source code.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Technology Stack Adherence
+Develop using UV, Python 3.13+, Claude Code, and Spec-Kit Plus as the defined technology stack.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Deliverables
+Deliver a GitHub repository containing a Constitution file, `specs` history folder, `/src` folder with Python source code, `README.md` with setup instructions, and `CLAUDE.md` with Claude Code instructions. The working console application must demonstrate adding tasks (title, description), listing tasks (status indicators), updating task details, deleting tasks by ID, and marking tasks as complete/incomplete.
 
-### [PRINCIPLE_6_NAME]
+## Requirements
 
+The application must be a command-line interface. All task data will be stored in-memory, without persistence to a database or file system.
 
-[PRINCIPLE__DESCRIPTION]
+## Quality Gates
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+All implemented features must have corresponding tests. The application must function correctly as a console application.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+All changes to the constitution must follow semantic versioning. Amendments require documentation and approval.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
+**Version**: 1.0.0 | **Ratified**: 2025-12-07 | **Last Amended**: 2025-12-07
 <!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
