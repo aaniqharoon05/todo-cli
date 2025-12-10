@@ -18,7 +18,7 @@ def main():
         print("5. Mark Task Status")
         print("6. Quit")
 
-        choice = input("Enter your choice: ")
+        choice = input("Enter your choice in numbers: ")
 
         if choice == '1':
             title = input("Enter task title: ")
