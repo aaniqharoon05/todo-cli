@@ -11,7 +11,8 @@
       "Bash(mkdir:*)",
       "Bash(uv run:*)",
       "Bash(uv pip:*)",
-      "Bash(git --version)"
+      "Bash(git --version)",
+      "Bash(git rev-parse:*)"
     ],
     "deny": [],
     "ask": []
